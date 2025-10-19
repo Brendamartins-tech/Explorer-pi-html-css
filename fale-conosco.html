@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang= "pt-br">
+
+<head>
+	<meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> >Explorer π | Planeje Sua Aventura</title>
+	<link rel="stylesheet" type="text/css" href="css/estilo.css"/>
+	<link rel="stylesheet" href="css/form.css"/>
+</head>
+<script src="_javascript/funcoes.js"></script>
+<script>
+       function calc_total() {
+        let qtd = parseInt(document.getElementById('cQtd').value) || 1;
+        let preco = 3000 * qtd;
+        document.getElementById('cTot').innerHTML = "R$ " + preco.toLocaleString('pt-BR') + ",00";
+}
+</script>
+<body>
+<div id="interface"> 
+
+	<header id="cabecalho">
+	<hgroup>
+	<h1>Explorer π</h1>
+	<h2>Planeje sua aventura</h2>
+	</hgroup>
+
+	<nav id="menu">
+	<h1>Menu Principal</h1>
+	<ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="specs.html">Roteiros & Tecnologias</a></li>
+        <li><a href="fotos.html">Galeria</a></li>
+        <li><a href="multimidia.html">Multimídia</a></li>
+        <li><a href="fale-conosco.html">Reserve Agora</a></li>
+      </ul>
+	</nav>
+	</header>
+
+<section id="corpo-full">
+	<article id="noticia-principal">
+		<header id="cabecalho-artigo">
+	<hgroup>
+	<h3>Fale Conosco > Contato</h3>
+	<h1>Planeje sua aventura</h1>
+	<h2>Monte seu pacote e receba uma proposta personalizada</h2>
+	</hgroup>
+	</header>
+
+
+<form method="post" id="fContato" oninput="calc_total();">
+        <fieldset id="usuario">
+          <legend>Identificação</legend>
+          <p><label for="cNome">Nome:</label> <input type="text" name="tNome" id="cNome" size="40" maxlength="40" placeholder="Digite seu nome completo"/></p>
+          <p><label for="cEmail">E-mail:</label> <input type="email" name="tEmail" id="cEmail" size="40" maxlength="40" placeholder="Digite seu e-mail"/></p>
+        </fieldset>
+
+        <fieldset id="endereco">
+          <legend>Informações de Partida</legend>
+          <p><label for="cCidade">Cidade:</label> <input type="text" name="tCidade" id="cCidade" size="20" maxlength="30"/></p>
+          <p><label for="cEstado">Estado:</label> 
+            <select name="tEstado" id="cEstado">
+              <option>Selecione...</option>
+              <option value="sp">SP</option>
+              <option value="rj">RJ</option>
+              <option value="mg">MG</option>
+              <option value="rs">RS</option>
+              <option value="ba">BA</option>
+              <option value="pr">PR</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset id="mensagem">
+          <legend>Consulta de Viagem</legend>
+          <p><label for="cNivel">Nível de Aventura:</label>
+            <input type="range" name="tNivel" id="cNivel" min="0" max="10" step="1" value="5" oninput="nivelOutput.value = cNivel.value">
+            <output name="nivelOutput" id="nivelOutput">5</output>
+          </p>
+
+          <p><label for="cMsg">Mensagem:</label><br/>
+            <textarea name="tMsg" id="cMsg" cols="45" rows="5" placeholder="Descreva o tipo de aventura que você procura..."></textarea>
+          </p>
+        </fieldset>
+
+        <fieldset id="pedido">
+          <legend>Reserva e Configuração do Kit</legend>
+          <p><input type="checkbox" name="tReserva" id="cReserva" checked/>
+            <label for="cReserva">Desejo contratar um Pacote Explorer π com o Kit Tecnológico.</label></p>
+
+          <p><label for="cCor">Cor do Kit:</label> 
+            <input type="color" name="tCor" id="cCor" value="#a33491"/>
+          </p>
+
+          <p><label for="cQtd">Quantidade de Kits:</label> 
+            <input type="number" name="tQtd" id="cQtd" min="1" max="10" value="1" oninput="calc_total();"/>
+          </p>
+
+          <p><label for="cTot">Preço Estimado:</label> 
+            <output id="cTot">R$ 3.000,00</output>
+          </p>
+        </fieldset>
+
+        <p><input type="submit" value="Enviar Pedido" class="btn-enviar"/></p>
+      </form>
+    </article>
+  </section>
+
+  <footer id="rodape">
+    <p>
+      Copyright &copy; 2025 - Explorer π <br/>
+      <a href="#">Instagram</a> | <a href="#">YouTube</a>
+    </p>
+  </footer>
+</div>
+
+    </body>
+    </html>

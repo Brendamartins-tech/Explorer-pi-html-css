@@ -1,0 +1,40 @@
+/* Layout geral */
+#bloco-midia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+/* Cada item de mídia */
+.midia-item {
+  flex: 1 1 45%;
+  background: #31520f;
+  border: 2px solid #042c05;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(8, 70, 23, 0.3);
+  text-align: center;
+}
+
+.midia-item h2 {
+  color: hsl(0, 0%, 100%);
+  margin-bottom: 15px;
+}
+
+.midia-item p {
+  margin-top: 12px;
+  color: #ddd;
+  font-size: 0.95em;
+}
+
+
+
+
+/* Vídeo */
+.midia-item video {
+  border: 2px solid #043918;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 200, 255, 0.4);
+}

@@ -1,0 +1,71 @@
+form {
+  width: 70%;
+  margin: 0 auto;
+  background-color: #31520f;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(5, 100, 19, 0.4);
+  color: #f0f0f0;
+}
+
+fieldset {
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+legend {
+  color: #b2d7b5;
+  font-weight: bold;
+  padding: 0 10px;
+}
+
+label {
+  display: inline-block;
+  width: 180px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+input, select, textarea, output {
+  background-color: #87b588;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  color: #fff;
+  padding: 5px;
+}
+
+textarea {
+  width: 90%;
+}
+
+.btn-enviar {
+  display: block;
+  margin: 20px auto;
+  background-color: #9cc47c;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(128, 206, 142, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #66b37d;
+  box-shadow: 0 0 25px rgba(0, 229, 255, 0.7);
+}
+
+input[type="color"] {
+  padding: 2px;
+  border: none;
+  height: 30px;
+  width: 60px;
+}
+
+input[type="range"] {
+  width: 60%;
+}
